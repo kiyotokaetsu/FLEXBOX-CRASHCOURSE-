@@ -1,0 +1,142 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #e5e5e5;
+    background-color: #c5c3c6;
+}
+
+img {
+    height: 300px;
+    display: flex;
+    align-items: flex-end;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.navbar {
+    background-color: #1985a1;
+    color: #e5e5e5;
+    height: 60px;
+}
+
+.navbar, .logo {
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 18px; 
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #4c5c68;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.header { 
+    background-color: #4c5c68;
+    color: white;
+    min-height: 400px;
+}
+
+.header h1 { 
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.header img { 
+    max-width: 800px;
+}
+
+.header .container { 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.boxes .container { 
+    display: flex;
+    justify-content: space-between;
+}
+
+.box {
+    flex: 1;
+    background-color: #4c5c68;
+    color: white;
+    border-radius: 10px;
+    margin: 20px 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+    padding: 15px 20px;
+}
+.box i {
+    margin-right: 10px;
+}
+
+::selection {
+    background-color: #1985a1;
+
+}
+
+::-moz-selection {
+    background-color: #1985a1;
+}
+
+.highlight {
+    color: #1985a1;
+}
+
+body, .p2 {
+    color: #ffee32;
+}
+
+@media(max-width: 768px) {
+    .header .container {
+    flex-direction: column;
+    padding-top: 20px;
+    text-align: center;
+    }
+
+    .boxes .container { 
+    display: block;
+    text-align: center;
+    }
+}
